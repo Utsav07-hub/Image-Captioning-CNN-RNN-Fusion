@@ -1,6 +1,6 @@
 # Automated Image Captioning Using Deep Learning: A Comprehensive Analysis of Image Captioning Models
 
-Pradeep_Singh
+UTSAV CHAUHAN
 
 _-Delhi Technological University_
 
